@@ -1,0 +1,46 @@
+<% layout('/layouts/boilerplate') -%>
+
+<div class="container mt-4 mb-5">
+
+  <!-- Image -->
+  <div class="mb-4">
+    <img 
+      src="<%= listing.image %>" 
+      class="img-fluid rounded listing-show-img"
+      alt="<%= listing.title %>"
+    >
+  </div>
+
+  <!-- Title & Location -->
+  <h3 class="mb-1"><%= listing.title %></h3>
+  <p class="text-muted mb-2">
+    <%= listing.location %>, <%= listing.country %>
+  </p>
+
+  <!-- Price -->
+   <h5 class="mb-3">
+   ₹ <%= listing.price.toLocaleString("en-IN") %>
+    <span class="text-muted fs-6">/ night</span>
+  </h5>
+
+  <hr>
+
+  <!-- Description -->
+  <p class="listing-description">
+    <%= listing.description %>
+  </p>
+
+  <!-- Actions -->
+  <div class="d-flex gap-2 mt-4">
+    <a href="/listings/<%= listing._id %>/edit" class="btn btn-outline-dark">
+      Edit
+    </a>
+
+    <form method="POST" action="/listings/<%= listing._id %>?_method=DELETE">
+      <button class="btn btn-danger">
+        Delete
+      </button>
+    </form>
+  </div>
+
+</div>

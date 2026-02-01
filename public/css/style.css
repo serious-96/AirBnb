@@ -1,0 +1,145 @@
+body {
+  padding-top: 10px; /* adjust based on navbar height */
+}
+
+
+
+/* footer */
+.footer {
+  background-color: #f7f7f7;
+  color: #222;
+  font-size: 14px;
+}
+
+.footer-title {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.footer-text {
+  color: #555;
+}
+
+.footer-links li {
+  margin-bottom: 6px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #555;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-icon {
+  font-size: 20px;
+  color: #222;
+}
+
+.footer-icon:hover {
+  color: #ff385c;
+}
+
+.footer-bottom {
+  color: #777;
+  font-size: 13px;
+}
+
+
+/* navbar */
+
+.airbnb-navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #ebebeb;
+  padding: 10px 20px;
+}
+
+.airbnb-navbar .navbar-brand i {
+  font-size: 26px;
+  color: #ff385c;
+}
+
+.airbnb-navbar .nav-link {
+  color: #222;
+  font-weight: 500;
+  margin-left: 15px;
+}
+
+.airbnb-navbar .nav-link:hover {
+  color: #ff385c;
+}
+
+.navbar-toggler {
+  border: none;
+}
+ 
+/* index */
+
+.listing-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.listing-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.listing-img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.card-text {
+  font-size: 14px;
+}
+
+
+.listing-desc {
+  font-size: 13px;
+  color: #717171;   /* Airbnb grey */
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.listing-price {
+  font-size: 14px;
+  font-weight: 600;
+  color: #222;
+}
+
+.listing-price span {
+  font-weight: 400;
+  color: #717171;
+}
+.listing-desc {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+
+/* show route */
+.listing-show-img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+}
+
+.listing-description {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #444;
+  max-width: 700px;
+}
+

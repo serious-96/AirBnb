@@ -1,0 +1,41 @@
+<% layout('/layouts/boilerplate') -%>
+
+<div class="container mt-4">
+  <h3 class="mb-4">All Listings</h3>
+
+  <div class="row">
+    <% for(let listing of allListings) { %>
+
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card listing-card h-100">
+
+          <img 
+            src="<%= listing.image %>" 
+            class="card-img-top listing-img" 
+            alt="<%= listing.title %>"
+          >
+
+          <div class="card-body">
+            <h6 class="card-title"><%= listing.title %></h6>
+
+            <!-- Description -->
+            <p class="listing-desc">
+              <%=listing.description 
+              %>
+            </p>
+
+            <p class="listing-price">
+              ₹ <%= listing.price %> <span>/ night</span>
+            </p>
+
+            <a href="/listings/<%= listing._id %>" class="stretched-link"></a>
+          </div>
+
+        </div>
+      </div>
+
+    <% } %>
+  </div>
+</div>
+
+
